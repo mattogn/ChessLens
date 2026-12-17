@@ -1,0 +1,18 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
+__pycache__/
+*.pyc
+.venv/
+# Models are downloaded by scripts/fetch-models.sh (too large for git)
+ios/ChessLens/Models/*.onnx
+ios/ChessLens/Models/*.nnue
+ios/ChessLens/Models/*.mlpackage
+# Training data stays private
+training/data/
+training/runs/
+# Mac app build output
+mac/.build/
+mac/build/
+.swiftpm/
